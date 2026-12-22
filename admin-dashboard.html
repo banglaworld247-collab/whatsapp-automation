@@ -3124,11 +3124,10 @@
             `;
         }
 
+        const PUBLIC_SITE_URL = 'https://tsbd.web.app';
+
         function formatApplicantWhatsAppMessage(tuition, tuitionId, tutorName = 'শিক্ষক') {
-            const origin = (window.location.origin && window.location.origin.startsWith('http'))
-                ? window.location.origin
-                : 'https://tsbd.web.app';
-            const detailsUrl = `${origin}/tuition-details.html?id=${tuitionId}`;
+            const detailsUrl = `${PUBLIC_SITE_URL}/tuition-details.html?id=${tuitionId}`;
 
             const jobId = tuition.jobId || (tuitionId ? String(tuitionId).slice(0, 5) : 'N/A');
             const cls = tuition.className || tuition.class || 'N/A';
@@ -3167,9 +3166,7 @@ ${detailsUrl}
         }
 
         function formatWhatsAppMessage(tuition, docId) {
-            const origin = window.location.origin;
-            const path = window.location.pathname.substring(0, window.location.pathname.lastIndexOf('/'));
-            const detailsUrl = `${origin}${path}/tuition-details.html?id=${docId}`;
+            const detailsUrl = `${PUBLIC_SITE_URL}/tuition-details.html?id=${docId}`;
 
             const jobId = tuition.jobId || 'N/A';
             const cls = tuition.className || tuition.class || 'N/A';
