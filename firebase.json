@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "tsbd",
     "public": ".",
     "ignore": [
       "firebase.json",

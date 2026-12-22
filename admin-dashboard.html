@@ -3127,7 +3127,7 @@
         function formatApplicantWhatsAppMessage(tuition, tuitionId, tutorName = 'শিক্ষক') {
             const origin = (window.location.origin && window.location.origin.startsWith('http'))
                 ? window.location.origin
-                : 'https://cms-of-jts.web.app';
+                : 'https://tsbd.web.app';
             const detailsUrl = `${origin}/tuition-details.html?id=${tuitionId}`;
 
             const jobId = tuition.jobId || (tuitionId ? String(tuitionId).slice(0, 5) : 'N/A');
